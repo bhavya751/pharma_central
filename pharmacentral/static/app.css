@@ -1,0 +1,17 @@
+:root {
+  --pc-muted: #6c757d;
+}
+
+code {
+  color: #0d6efd;
+}
+
+.table td,
+.table th {
+  white-space: nowrap;
+}
+
+.pc-badge {
+  font-size: 0.75rem;
+}
+
